@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culinary & Events - Premium Catering & Event Planning</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+        }
+        .text-gold {
+            color: #D4A574;
+        }
+        .bg-gold {
+            background-color: #D4A574;
+        }
+        .hover-gold:hover {
+            color: #D4A574;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-sm">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-green-700 to-green-900 rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">C&E</span>
+                    </div>
+                    <span class="text-xl font-bold text-gray-900 hidden sm:inline">Culinary & Events</span>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover-gold transition duration-300 text-sm font-medium">Home</a>
+                    <a href="#services" class="text-gray-700 hover-gold transition duration-300 text-sm font-medium">Services</a>
+                    <a href="#menu" class="text-gray-700 hover-gold transition duration-300 text-sm font-medium">Menu</a>
+                    <a href="#gallery" class="text-gray-700 hover-gold transition duration-300 text-sm font-medium">Gallery</a>
+                    <a href="#about" class="text-gray-700 hover-gold transition duration-300 text-sm font-medium">About</a>
+                    <a href="#contact" class="text-gray-700 hover-gold transition duration-300 text-sm font-medium">Contact</a>
+                </div>
+
+                <!-- CTA Button -->
+                <button class="bg-gold text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-opacity-90 transition duration-300 shadow-md">
+                    Book an Event
+                </button>
+            </div>
+
+            <!-- Mobile Menu Toggle (simplified) -->
+            <div class="md:hidden mt-4 flex justify-center space-x-4 text-xs">
+                <a href="#home" class="text-gray-700">Home</a>
+                <a href="#services" class="text-gray-700">Services</a>
+                <a href="#menu" class="text-gray-700">Menu</a>
+                <a href="#gallery" class="text-gray-700">Gallery</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen bg-cover bg-center flex items-center justify-center" style="background-image: url('https://images.unsplash.com/photo-1555939594-58d7cb561d1b?w=1200&h=800&fit=crop');">
+        <!-- Dark Overlay -->
+        <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-3xl">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
+                Creating Unforgettable Events Through Taste & Style
+            </h1>
+            <p class="text-lg sm:text-xl text-gray-100 mb-8 leading-relaxed">
+                Premium catering and event planning for your most important moments
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-gold text-white px-8 py-3 rounded-full font-semibold hover:bg-opacity-90 transition duration-300 shadow-lg">
+                    Book an Event
+                </button>
+                <button class="bg-white bg-opacity-20 text-white px-8 py-3 rounded-full font-semibold hover:bg-opacity-30 transition duration-300 backdrop-blur-sm border border-white border-opacity-30">
+                    View Menu
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 sm:py-20 lg:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-12 sm:mb-16">
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+                    Our Services
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Comprehensive solutions tailored to your event needs
+                </p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 group">
+                    <div class="h-48 bg-gradient-to-br from-green-700 to-green-900 flex items-center justify-center">
+                        <svg class="w-16 h-16 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path>
+                        </svg>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Catering Services</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            From intimate dinners to grand galas, our experienced chefs deliver exceptional culinary experiences with meticulously curated menus.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 group">
+                    <div class="h-48 bg-gradient-to-br from-amber-600 to-amber-800 flex items-center justify-center">
+                        <svg class="w-16 h-16 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                        </svg>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Event Planning & Coordination</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Our dedicated team handles every detail, from conceptualization to execution, ensuring your event runs flawlessly.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition duration-300 group">
+                    <div class="h-48 bg-gradient-to-br from-red-700 to-red-900 flex items-center justify-center">
+                        <svg class="w-16 h-16 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3">Private Chef & Home Dining</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            Experience fine dining in the comfort of your home with our award-winning private chefs crafting personalized tasting menus.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu / Packages Section -->
+    <section id="menu" class="py-16 sm:py-20 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-12 sm:mb-16">
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+                    Event Packages
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Choose the perfect package for your special occasion
+                </p>
+            </div>
+
+            <!-- Packages Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Package 1 -->
+                <div class="rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 border border-gray-200">
+                    <div class="bg-gradient-to-r from-gray-100 to-gray-50 p-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Essentials</h3>
+                        <p class="text-gray-600 mb-4">Perfect for intimate gatherings</p>
+                        <div class="text-4xl font-bold text-gold mb-6">$35<span class="text-lg text-gray-600">/pp</span></div>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <p class="font-semibold text-gray-900">Includes:</p>
+                        <ul class="space-y-3 text-gray-700 mb-8">
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Appetizers</li>
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Main Course</li>
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Basic Dessert</li>
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Beverages</li>
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Service Staff</li>
+                        </ul>
+                        <button class="w-full bg-gray-200 text-gray-900 py-3 rounded-full font-semibold hover:bg-gray-300 transition duration-300">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Package 2 - Featured -->
+                <div class="rounded-2xl overflow-hidden shadow-2xl hover:shadow-3xl transition duration-300 border-2 border-gold md:scale-105">
+                    <div class="bg-gradient-to-r from-gold to-amber-600 p-8 text-white">
+                        <div class="inline-block bg-white bg-opacity-30 px-3 py-1 rounded-full text-sm font-semibold mb-3">
+                            Most Popular
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">Premium</h3>
+                        <p class="mb-4 opacity-90">For memorable celebrations</p>
+                        <div class="text-4xl font-bold mb-6">$55<span class="text-lg opacity-90">/pp</span></div>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <p class="font-semibold text-gray-900">Includes:</p>
+                        <ul class="space-y-3 text-gray-700 mb-8">
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Cocktail Reception</li>
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Multi-Course Dinner</li>
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Premium Desserts</li>
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Open Bar</li>
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Event Coordination</li>
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Professional Service</li>
+                        </ul>
+                        <button class="w-full bg-gold text-white py-3 rounded-full font-semibold hover:bg-opacity-90 transition duration-300">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 border border-gray-200">
+                    <div class="bg-gradient-to-r from-green-900 to-green-800 p-8 text-white">
+                        <h3 class="text-2xl font-bold text-white mb-2">Luxury</h3>
+                        <p class="text-gray-100 mb-4">For extraordinary events</p>
+                        <div class="text-4xl font-bold mb-6">$85<span class="text-lg text-gray-100">/pp</span></div>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <p class="font-semibold text-gray-900">Includes:</p>
+                        <ul class="space-y-3 text-gray-700 mb-8">
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Champagne Reception</li>
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Gourmet Multi-Course</li>
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Wine Pairings</li>
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Custom Desserts</li>
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Full Bar Service</li>
+                            <li class="flex items-center"><span class="text-gold mr-3">✓</span> Premium Coordination</li>
+                        </ul>
+                        <button class="w-full bg-green-900 text-white py-3 rounded-full font-semibold hover:bg-green-800 transition duration-300">
+                            Request Quote
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 sm:py-20 lg:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-12 sm:mb-16">
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+                    Gallery
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Explore our past events and culinary creations
+                </p>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <!-- Gallery Item 1 -->
+                <div class="relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition duration-300 h-64 group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=500&h=500&fit=crop" alt="Event 1" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
+                        <span class="text-white text-lg font-semibold opacity-0 group-hover:opacity-100 transition duration-300">Gala Dinner</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition duration-300 h-64 group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1519167758993-2c1125b64c19?w=500&h=500&fit=crop" alt="Event 2" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
+                        <span class="text-white text-lg font-semibold opacity-0 group-hover:opacity-100 transition duration-300">Wedding Reception</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition duration-300 h-64 group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&h=500&fit=crop" alt="Event 3" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
+                        <span class="text-white text-lg font-semibold opacity-0 group-hover:opacity-100 transition duration-300">Plated Courses</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition duration-300 h-64 group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1559329007-40790c9c71f7?w=500&h=500&fit=crop" alt="Event 4" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
+                        <span class="text-white text-lg font-semibold opacity-0 group-hover:opacity-100 transition duration-300">Corporate Event</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition duration-300 h-64 group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178f50002991?w=500&h=500&fit=crop" alt="Event 5" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
+                        <span class="text-white text-lg font-semibold opacity-0 group-hover:opacity-100 transition duration-300">Dessert Station</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition duration-300 h-64 group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&h=500&fit=crop" alt="Event 6" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
+                        <span class="text-white text-lg font-semibold opacity-0 group-hover:opacity-100 transition duration-300">Cocktail Hour</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 7 -->
+                <div class="relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition duration-300 h-64 group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&h=500&fit=crop" alt="Event 7" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
+                        <span class="text-white text-lg font-semibold opacity-0 group-hover:opacity-100 transition duration-300">Fine Dining</span>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 8 -->
+                <div class="relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition duration-300 h-64 group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1504674900967-af329e42b08f?w=500&h=500&fit=crop" alt="Event 8" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
+                        <span class="text-white text-lg font-semibold opacity-0 group-hover:opacity-100 transition duration-300">Celebrations</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 sm:py-20 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-12 sm:mb-16">
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+                    Client Testimonials
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    See what our clients have to say about their experience
+                </p>
+            </div>
+
+            <!-- Testimonials Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-lg transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-br from-gold to-amber-600 rounded-full"></div>
+                        <div class="ml-4">
+                            <p class="font-semibold text-gray-900">Sarah Mitchell</p>
+                            <p class="text-sm text-gray-600">Wedding Client</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-1 mb-4">
+                        <span class="text-gold">★</span>
+                        <span class="text-gold">★</span>
+                        <span class="text-gold">★</span>
+                        <span class="text-gold">★</span>
+                        <span class="text-gold">★</span>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        "Culinary & Events made our wedding reception absolutely magical. Every detail was perfect, and the food was extraordinary. Highly recommend!"
+                    </p>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-lg transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-br from-green-700 to-green-900 rounded-full"></div>
+                        <div class="ml-4">
+                            <p class="font-semibold text-gray-900">James Chen</p>
+                            <p class="text-sm text-gray-600">Corporate Client</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-1 mb-4">
+                        <span class="text-gold">★</span>
+                        <span class="text-gold">★</span>
+                        <span class="text-gold">★</span>
+                        <span class="text-gold">★</span>
+                        <span class="text-gold">★</span>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        "Professional, creative, and delicious. They handled our corporate gala flawlessly. Our guests couldn't stop talking about the food!"
+                    </p>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-50 rounded-2xl p-8 hover:shadow-lg transition duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-gradient-to-br from-red-600 to-red-800 rounded-full"></div>
+                        <div class="ml-4">
+                            <p class="font-semibold text-gray-900">Emma Rodriguez</p>
+                            <p class="text-sm text-gray-600">Private Dining Client</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-1 mb-4">
+                        <span class="text-gold">★</span>
+                        <span class="text-gold">★</span>
+                        <span class="text-gold">★</span>
+                        <span class="text-gold">★</span>
+                        <span class="text-gold">★</span>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        "Our private chef experience was incredible. Personalized menu, impeccable service, and an unforgettable evening. Worth every penny!"
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 sm:py-20 lg:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-12 sm:mb-16">
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+                    About Us
+                </h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Meet the team behind unforgettable events
+                </p>
+            </div>
+
+            <!-- Brand Story -->
+            <div class="mb-16 text-center">
+                <p class="text-lg text-gray-700 leading-relaxed max-w-3xl mx-auto mb-6">
+                    Founded in 2010, Culinary & Events has been crafting exceptional experiences for over a decade. Our passion for culinary excellence and attention to detail has made us the preferred choice for premium events throughout the region. We believe that great food and flawless coordination create lasting memories.
+                </p>
+            </div>
+
+            <!-- Team Profiles -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Chef Profile -->
+                <div class="text-center">
+                    <div class="relative mb-8">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop" alt="Chef James" class="w-full max-w-sm rounded-2xl shadow-lg mx-auto">
+                        <div class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 bg-gold text-white px-6 py-2 rounded-full font-semibold">
+                            Executive Chef
+                        </div>
+                    </div>
+                    <h3 class="text-3xl font-bold text-gray-900 mt-6 mb-2">Chef James Wilson</h3>
+                    <p class="text-gold font-semibold mb-4">Culinary Director</p>
+                    <p class="text-gray-700 leading-relaxed max-w-sm mx-auto">
+                        Award-winning chef with 20+ years of experience in fine dining. Specializes in modern European cuisine with creative fusion elements. James leads our culinary vision and personally oversees every event menu.
+                    </p>
+                </div>
+
+                <!-- Event Planner Profile -->
+                <div class="text-center">
+                    <div class="relative mb-8">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop" alt="Victoria" class="w-full max-w-sm rounded-2xl shadow-lg mx-auto">
+                        <div class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 bg-green-900 text-white px-6 py-2 rounded-full font-semibold">
+                            Event Planning
+                        </div>
+                    </div>
+                    <h3 class="text-3xl font-bold text-gray-900 mt-6 mb-2">Victoria Laurent</h3>
+                    <p class="text-gold font-semibold mb-4">Event Planning Director</p>
+                    <p class="text-gray-700 leading-relaxed max-w-sm mx-auto">
+                        Creative event designer with expertise in transforming visions into reality. Victoria coordinates every detail with precision and elegance, ensuring each event reflects your unique style and preferences.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Booking Section -->
+    <section id="contact" class="py-16 sm:py-20 lg:py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-12 sm:mb-16">
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+                    Book Your Event
+                </h2>
+                <p class="text-lg text-gray-600">
+                    Let's create something unforgettable together
+                </p>
+            </div>
+
+            <!-- Booking Form -->
+            <form class="space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Name Field -->
+                    <div>
+                        <label for="name" class="block text-sm font-semibold text-gray-900 mb-2">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold focus:ring-opacity-50 transition duration-300" required>
+                    </div>
+
+                    <!-- Email Field -->
+                    <div>
+                        <label for="email" class="block text-sm font-semibold text-gray-900 mb-2">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold focus:ring-opacity-50 transition duration-300" required>
+                    </div>
+
+                    <!-- Event Type -->
+                    <div>
+                        <label for="eventType" class="block text-sm font-semibold text-gray-900 mb-2">Event Type</label>
+                        <select id="eventType" name="eventType" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold focus:ring-opacity-50 transition duration-300" required>
+                            <option value="">Select an event type</option>
+                            <option value="wedding">Wedding</option>
+                            <option value="corporate">Corporate Event</option>
+                            <option value="private">Private Dining</option>
+                            <option value="birthday">Birthday Party</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <!-- Guest Count -->
+                    <div>
+                        <label for="guests" class="block text-sm font-semibold text-gray-900 mb-2">Number of Guests</label>
+                        <input type="number" id="guests" name="guests" placeholder="50" min="1" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold focus:ring-opacity-50 transition duration-300" required>
+                    </div>
+
+                    <!-- Event Date -->
+                    <div>
+                        <label for="date" class="block text-sm font-semibold text-gray-900 mb-2">Preferred Date</label>
+                        <input type="date" id="date" name="date" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold focus:ring-opacity-50 transition duration-300" required>
+                    </div>
+
+                    <!-- Budget -->
+                    <div>
+                        <label for="budget" class="block text-sm font-semibold text-gray-900 mb-2">Budget Range</label>
+                        <select id="budget" name="budget" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold focus:ring-opacity-50 transition duration-300" required>
+                            <option value="">Select a budget</option>
+                            <option value="5k">$5,000 - $10,000</option>
+                            <option value="10k">$10,000 - $25,000</option>
+                            <option value="25k">$25,000 - $50,000</option>
+                            <option value="50k">$50,000+</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Message -->
+                <div>
+                    <label for="message" class="block text-sm font-semibold text-gray-900 mb-2">Additional Details</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell us about your vision for the event..." class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold focus:ring-opacity-50 transition duration-300 resize-none"></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-4">
+                    <button type="submit" class="w-full bg-gold text-white py-4 rounded-lg font-semibold text-lg hover:bg-opacity-90 transition duration-300 shadow-lg">
+                        Submit Booking Request
+                    </button>
+                    <p class="text-center text-sm text-gray-600 mt-4">
+                        We'll respond within 24 hours to confirm your event details.
+                    </p>
+                </div>
+            </form>
+
+            <!-- Contact Info -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 pt-16 border-t border-gray-200">
+                <div class="text-center">
+                    <div class="inline-block w-12 h-12 bg-gold rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <p class="font-semibold text-gray-900">Email</p>
+                    <p class="text-gray-600">hello@culinaryevents.com</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="inline-block w-12 h-12 bg-gold rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                    </div>
+                    <p class="font-semibold text-gray-900">Phone</p>
+                    <p class="text-gray-600">+1 (555) 123-4567</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="inline-block w-12 h-12 bg-gold rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </div>
+                    <p class="font-semibold text-gray-900">Location</p>
+                    <p class="text-gray-600">123 Culinary Lane, Gourmet City</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 sm:py-16 lg:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <!-- Logo & Description -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-gold to-amber-600 rounded-lg flex items-center justify-center">
+                            <span class="text-gray-900 font-bold text-lg">C&E</span>
+                        </div>
+                        <span class="text-xl font-bold text-white">Culinary & Events</span>
+                    </div>
+                    <p class="text-sm leading-relaxed">
+                        Creating unforgettable events through premium catering and expert event planning since 2010.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#home" class="hover:text-gold transition duration-300">Home</a></li>
+                        <li><a href="#services" class="hover:text-gold transition duration-300">Services</a></li>
+                        <li><a href="#menu" class="hover:text-gold transition duration-300">Packages</a></li>
+                        <li><a href="#gallery" class="hover:text-gold transition duration-300">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Services</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-gold transition duration-300">Catering</a></li>
+                        <li><a href="#" class="hover:text-gold transition duration-300">Event Planning</a></li>
+                        <li><a href="#" class="hover:text-gold transition duration-300">Private Chef</a></li>
+                        <li><a href="#" class="hover:text-gold transition duration-300">Menu Design</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social Media -->
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-gold transition duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-gold transition duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.953 4.57a10 10 0 002.856-3.915 9.964 9.964 0 01-2.824.856 4.958 4.958 0 00-8.72 4.516A14.048 14.048 0 011.359 4.137a4.948 4.948 0 001.534 6.614 4.934 4.934 0 01-2.224-.564v.06a4.961 4.961 0 003.946 4.858 4.946 4.946 0 002.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-gold transition duration-300">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><rect width="24" height="24" rx="5" ry="5" fill="none"/><path d="M12 2.163c3.204 0 3.584.011 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.011 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.011-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.011-3.584.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163C8.756 0 8.331.011 7.052.072 2.697.272.273 2.69.073 7.052.011 8.331 0 8.756 0 12s.011 3.669.072 4.948c.2 4.358 2.618 6.78 6.98 6.98C8.331 23.989 8.756 24 12 24s3.669-.011 4.948-.072c4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.704.073-4.948s-.011-3.669-.072-4.948c-.196-4.355-2.618-6.78-6.979-6.98C15.668.011 15.243 0 12 0z"/><circle cx="12" cy="12" r="3.6"/><circle cx="18.406" cy="5.594" r=".6"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="border-t border-gray-800 pt-8 text-center text-sm">
+                <p>&copy; 2026 Culinary & Events. All rights reserved.</p>
+                <div class="flex justify-center space-x-6 mt-4 text-xs">
+                    <a href="#" class="hover:text-gold transition duration-300">Privacy Policy</a>
+                    <a href="#" class="hover:text-gold transition duration-300">Terms of Service</a>
+                    <a href="#" class="hover:text-gold transition duration-300">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
